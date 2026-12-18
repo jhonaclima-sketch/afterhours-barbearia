@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Afterhours Barbearia — O mesmo você. Mais afiado.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="#topo">AFTER<span>HOURS</span><small>BARBEARIA</small></a>
+    <div class="nav-links">
+      <a href="#arte">A arte</a><a href="#servicos">Serviços</a><a href="#barbeiros">Barbeiros</a><a href="#clube">O clube</a>
+    </div>
+    <a class="btn nav-cta" href="#reservar">Reservar cadeira</a>
+  </div>
+  <div id="progress"></div>
+</nav>
+
+<header class="hero" id="topo">
+  <div class="hero-bg"><img src="antes.jpg" alt="Homem descabelado, antes do corte"></div>
+  <div class="wrap hero-in">
+    <div class="eyebrow">Afterhours · Barbearia premium</div>
+    <h1>Um pouquinho fora do lugar.<br><span class="serif">Muito mais você.</span></h1>
+    <p>Cortes de precisão, barba desenhada na navalha e estilo intencional — até mais tarde, pra caber na sua rotina. Venha como você é.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="#reservar">Reservar minha cadeira</a>
+      <a class="btn ghost" href="#servicos">Ver serviços e preços</a>
+    </div>
+    <div class="hero-badges">
+      <span class="badge">★ <b>4,9</b> · 1.280 avaliações</span>
+      <span class="badge">Aberto até <b>22h</b></span>
+      <span class="badge"><b>Ponta Grossa</b> · PR</span>
+    </div>
+    <div class="scroll-cue">Role para ver a transformação</div>
+  </div>
+</header>
+
+<!-- JORNADA -->
+<div class="journey" id="jornada">
+  <div class="journey-track" id="journeyTrack">
+    <div class="journey-stage">
+      <div class="scene" data-scene>
+        <img src="cadeira.jpg" alt="Cliente sentado na cadeira enquanto o barbeiro corta seu cabelo">
+        <div class="scene-copy">
+          <div class="num">01 · A CADEIRA</div>
+          <h2>Um corte acima.<br><span class="serif">Boas mãos. Cabelo melhor.</span></h2>
+          <p>Você senta, a gente escuta. Formato do rosto, tipo de fio, seu estilo de vida — o corte nasce da conversa, não do molde.</p>
+        </div>
+      </div>
+      <div class="scene" data-scene>
+        <img src="barba.jpg" alt="Barbeiro desenhando a barba do cliente com navalha">
+        <div class="scene-copy">
+          <div class="num">02 · OS DETALHES FINOS</div>
+          <h2>Cortar. Modelar.<br><span class="serif">Finalizar.</span></h2>
+          <p>Toalha quente, navalha no contorno e acabamento fio a fio. É no detalhe que o corte vira assinatura.</p>
+          <div class="chips"><span class="chip">Cabelo</span><span class="chip">Barba</span><span class="chip">Navalha</span><span class="chip">Finalização</span></div>
+        </div>
+      </div>
+      <div class="scene" data-scene>
+        <img src="ferramentas.jpg" alt="Tesouras, máquinas e ferramentas de barbearia sobre mesa escura">
+        <div class="scene-copy">
+          <div class="num">03 · O RITUAL</div>
+          <h2>Deixe o velho<br><span class="serif">para trás.</span></h2>
+          <p>Ferramenta afiada, produto certo e tempo sem pressa. Uma pausa no seu dia — com café, cerveja gelada ou só silêncio, você escolhe.</p>
+        </div>
+      </div>
+      <div class="scene" data-scene>
+        <img src="resultado.jpg" alt="Homem de terno escuro, cabelo e barba alinhados, depois do corte" style="object-position:70% 15%">
+        <div class="scene-copy">
+          <div class="num">04 · O RESULTADO</div>
+          <h2>O mesmo você.<br><span class="serif">Mais afiado.</span></h2>
+          <p>Venha como você é. Saia como você mesmo — só que na sua melhor versão.</p>
+          <div class="chips"><span class="chip" style="background:var(--brass);color:#171207">Continue e reserve sua cadeira ↓</span></div>
+        </div>
+      </div>
+      <div class="journey-ui" id="journeyDots"></div>
+      <div class="journey-bar"><i id="journeyFill"></i></div>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq"></div></div>
+
+<!-- A ARTE -->
+<section id="arte">
+  <div class="wrap arte-grid">
+    <div class="arte-imgs reveal">
+      <img class="main" src="interior.jpg" alt="Interior escuro e elegante da barbearia, com cadeira de couro e espelhos dourados">
+      <img class="small" src="corte.webp" alt="Barbeiro finalizando o corte de um cliente">
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">A arte</div>
+      <h2 style="font-size:clamp(2.6rem,5.5vw,4rem);margin:.4rem 0 .8rem">Barbearia é ofício.<br><span class="serif" style="color:var(--brass2)">E também é pausa.</span></h2>
+      <p style="color:var(--muted)">A Afterhours nasceu em Ponta Grossa pra quem não consegue parar no meio do dia. Abrimos até às 22h, com hora marcada de verdade: sua cadeira te espera, não o contrário. Couro, madeira escura, luz baixa e barbeiros que dominam do clássico ao fade mais limpo.</p>
+      <div class="stats">
+        <div class="stat"><b data-count="12">0</b><span>anos de ofício</span></div>
+        <div class="stat"><b data-count="18400">0</b><span>cortes feitos</span></div>
+        <div class="stat"><b data-count="49" data-decimal="1">0</b><span>nota média dos clientes</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Serviços</div>
+      <h2>Escolha o seu <span class="serif" style="color:var(--brass2)">ritual</span></h2>
+      <p>Toque num serviço pra já deixar ele selecionado na reserva. Sem surpresa no caixa: o preço é o daqui.</p>
+    </div>
+    <div class="svc-grid" id="svcGrid"></div>
+    <div class="extras-list reveal" id="extrasList"></div>
+  </div>
+</section>
+
+<!-- ANTES E DEPOIS -->
+<section id="antes-depois" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Antes e depois</div>
+      <h2>Arraste e <span class="serif" style="color:var(--brass2)">veja a diferença</span></h2>
+      <p>Do descabelado ao alinhado em uma visita. Arraste o controle sobre a foto.</p>
+    </div>
+    <div class="ba reveal" id="baBox">
+      <img class="before" src="antes.jpg" alt="Antes: cabelo descabelado e barba por fazer">
+      <div class="after-wrap" id="baAfter"><img src="resultado.jpg" alt="Depois: cabelo alinhado, barba desenhada e terno"></div>
+      <label class="l-before">ANTES</label><label class="l-after">DEPOIS</label>
+      <div class="ba-line" id="baLine"></div>
+      <div class="ba-handle" id="baHandle">⇔</div>
+      <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+    </div>
+  </div>
+</section>
+
+<!-- BARBEIROS -->
+<section id="barbeiros" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Os barbeiros</div>
+      <h2>Boas mãos, <span class="serif" style="color:var(--brass2)">você escolhe quais</span></h2>
+      <p>Cada um com sua especialidade. Toque pra escolher quem vai te atender — ou deixe “primeiro disponível” na reserva.</p>
+    </div>
+    <div class="barber-grid" id="barberGrid"></div>
+  </div>
+</section>
+
+<!-- CLUBE -->
+<section id="clube">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">O clube</div>
+      <h2>Sempre alinhado, <span class="serif" style="color:var(--brass2)">sem pensar nisso</span></h2>
+      <p>Assinatura mensal com cortes ilimitados nos planos Premium e Black, prioridade de horário e desconto em produtos. Cancele quando quiser.</p>
+    </div>
+    <div class="toggle reveal" role="group" aria-label="Período do plano">
+      <button id="tgMonthly" class="active">Mensal</button>
+      <button id="tgQuarterly">Trimestral · −10%</button>
+    </div>
+    <div class="plan-grid" id="planGrid"></div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Quem já sentou na cadeira</div>
+      <h2>Palavra de <span class="serif" style="color:var(--brass2)">cliente</span></h2>
+    </div>
+    <div class="testi-grid">
+      <article class="testi reveal"><div class="stars">★★★★★</div><p>“Saio do trabalho às 19h e sempre achei que barbearia boa era só no sábado. Aqui corto na terça à noite, sem fila e sem pressa. O fade do Rafael é o melhor que já tive.”</p><b>Diego M.</b><span>Cliente do clube há 8 meses</span></article>
+      <article class="testi reveal"><div class="stars">★★★★★</div><p>“Fiz o Reset completo antes do meu casamento. Barba desenhada na navalha, toalha quente, tudo no capricho. Nas fotos dá pra ver a diferença.”</p><b>André S.</b><span>Reset completo</span></article>
+      <article class="testi reveal"><div class="stars">★★★★★</div><p>“Ambiente que dá vontade de ficar: luz baixa, som bom, café decente. E o corte dura — três semanas depois ainda está no lugar.”</p><b>Lucas P.</b><span>Corte + barba</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Perguntas frequentes</div>
+      <h2>Antes de <span class="serif" style="color:var(--brass2)">sentar</span></h2>
+    </div>
+    <div class="faq" id="faqBox"></div>
+  </div>
+</section>
+
+<!-- RESERVA -->
+<section id="reservar">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Reservar cadeira</div>
+      <h2>Sua cadeira <span class="serif" style="color:var(--brass2)">te espera</span></h2>
+      <p>Monte sua reserva e envie pelo WhatsApp. A gente confirma em poucos minutos no horário de funcionamento.</p>
+    </div>
+    <div class="book-grid">
+      <form class="form-card reveal" id="bookForm">
+        <div class="two">
+          <div class="field"><label for="fName">Seu nome</label><input id="fName" type="text" placeholder="Ex.: Jonathan" autocomplete="name"></div>
+          <div class="field"><label for="fPhone">Seu WhatsApp</label><input id="fPhone" type="tel" placeholder="(42) 99999-9999" autocomplete="tel"></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="fService">Serviço</label><select id="fService"></select></div>
+          <div class="field"><label for="fBarber">Barbeiro</label><select id="fBarber"></select></div>
+        </div>
+        <div class="field"><label for="fDate">Data</label><input id="fDate" type="date"></div>
+        <div class="field"><label>Horário</label><div class="times" id="timesBox"></div></div>
+        <div class="field"><label>Extras (opcional)</label><div class="addons" id="addonsBox"></div></div>
+        <div class="field" style="margin-bottom:0"><label for="fNotes">Alguma observação?</label><textarea id="fNotes" rows="2" placeholder="Ex.: quero manter o comprimento em cima, só limpar as laterais…"></textarea></div>
+      </form>
+      <aside class="summary reveal">
+        <h3>Resumo da reserva</h3>
+        <div class="sum-row"><span>Serviço</span><b id="sService">—</b></div>
+        <div class="sum-row"><span>Barbeiro</span><b id="sBarber">—</b></div>
+        <div class="sum-row"><span>Data</span><b id="sDate">—</b></div>
+        <div class="sum-row"><span>Horário</span><b id="sTime">—</b></div>
+        <div class="sum-row"><span>Extras</span><b id="sExtras">Nenhum</b></div>
+        <div class="sum-row"><span>Duração estimada</span><b id="sDuration">—</b></div>
+        <div class="sum-total"><span>Total</span><span class="amount" id="sTotal">R$ 0</span></div>
+        <button class="btn" id="sendBtn" type="button">Enviar reserva pelo WhatsApp</button>
+        <small>Pagamento na barbearia: Pix, cartão ou dinheiro. Cancele grátis até 2h antes.</small>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer id="contato">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#topo">AFTER<span>HOURS</span><small>BARBEARIA</small></a>
+        <p style="margin-top:1rem">O mesmo você. Mais afiado.<br>Venha como você é, saia como você mesmo.</p>
+      </div>
+      <div>
+        <h3>Onde estamos</h3>
+        <ul>
+          <li>Rua Balduíno Taques, 480 — Centro</li>
+          <li>Ponta Grossa · PR</li>
+          <li>WhatsApp: (42) 99999-9999</li>
+          <li>@afterhours.barbearia</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Horários</h3>
+        <ul>
+          <li>Segunda a sexta · 9h às 22h</li>
+          <li>Sábado · 8h às 20h</li>
+          <li>Domingo · fechado pra recarregar</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Afterhours Barbearia · Ponta Grossa, PR</span>
+      <span>Preços e contato de exemplo, pra trocar pelos reais.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn ghost" href="#servicos" style="background:rgba(20,18,14,.9)">Serviços</a>
+  <a class="btn" href="#reservar">Reservar cadeira</a>
+</div>
+<div id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
